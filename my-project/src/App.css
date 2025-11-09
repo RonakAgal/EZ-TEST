@@ -1,0 +1,74 @@
+/* 🌈 Full-screen gradient background with animation */
+.main-container {
+  min-height: 100vh;
+  background: linear-gradient(-45deg, #5b86e5, #36d1dc, #667eea, #764ba2);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem 1rem;
+  font-family: "Poppins", sans-serif;
+  color: white;
+  text-align: center;
+}
+
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* 🏢 Header Styles */
+.header {
+  margin-top: 2rem;
+}
+
+.company-name {
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  font-weight: 700;
+  animation: fadeDown 1s ease forwards;
+}
+
+.tagline {
+  font-size: 1.1rem;
+  opacity: 0.85;
+  animation: fadeDown 1.3s ease forwards;
+}
+
+/* ✨ Footer */
+.footer {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-bottom: 1rem;
+}
+
+/* Fade animation for text */
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .company-name {
+    font-size: 1.8rem;
+  }
+  .tagline {
+    font-size: 1rem;
+  }
+}
